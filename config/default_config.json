@@ -1,0 +1,59 @@
+{
+    "hotkeys": {
+        "toggleMenu": 45,
+        "toggleESP": 112,
+        "toggleCombatBot": 113,
+        "toggleSpeedHack": 114,
+        "teleportToTarget": 115,
+        "savePosition": 116,
+        "panic": 35
+    },
+    "esp": {
+        "enabled": true,
+        "showNames": true,
+        "showHealth": true,
+        "showDistance": true,
+        "showBoundingBox": true,
+        "maxDistance": 200.0,
+        "colorEnemy": 4294901760,
+        "colorFriendly": 4278255360,
+        "colorNeutral": 4294967040,
+        "colorResource": 4278255615,
+        "filterPlayers": true,
+        "filterNPCs": true,
+        "filterResources": true,
+        "filterChests": true
+    },
+    "combatBot": {
+        "enabled": false,
+        "rotationDelay": 0.8,
+        "targetSwitchDelay": 0.5,
+        "maxEngageRange": 30.0,
+        "useHeavyAttack": true,
+        "useLight": true,
+        "blockCancel": false,
+        "burstComboSlot": 1,
+        "abilityRotation": [1, 2, 3, 4, 5]
+    },
+    "speedHack": {
+        "enabled": false,
+        "multiplier": 1.5
+    },
+    "teleport": {
+        "enabled": false,
+        "bookmarks": [
+            {
+                "name": "Rawl'kha Wayshrine",
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            }
+        ]
+    },
+    "botTiming": {
+        "inputJitter": 0.05,
+        "actionCooldown": 0.15,
+        "harvestDelay": 1.2,
+        "lootDelay": 0.3
+    }
+}
